@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harrydev104.github.io/zinseszinsrechner-guide/sitemap.xml
